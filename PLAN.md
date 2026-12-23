@@ -11,10 +11,11 @@ Extracted from the [Winter 2026 CS224N site](https://web.stanford.edu/class/cs22
 | Loss | **negative sampling** | cross-entropy | cross-entropy | **log-ratio preference loss** |
 | Update loop | same | same | same | same |
 
-So the loop is written once (`core/trainer.py`), and for each paper the first question is: *which slot changed?*
+So the loop is written once, in `core/`, and for each paper the first question is: *which slot changed?*
 
 **Each unit:** skim the paper → name the slot that changed → write tensor shapes on paper →
-implement until tests pass → break it on purpose → next day, rewrite the key part from a blank file.
+list the tests and the bug each one catches → write the tests →
+implement until they pass → plant bugs to check the tests → next day, rewrite the key part from a blank file.
 
 Course assignment solutions stay in `private/`, which git ignores. Only my own implementations are published here.
 

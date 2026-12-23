@@ -6,7 +6,7 @@ Most papers change one part of a skeleton that otherwise stays the same:
 
 **batch → model → loss → update loop**
 
-This repo keeps the skeleton in `core/` and implements each paper as a delta on top of it. For every paper, the first question is: *which part changed?*
+This repo will keep the skeleton in `core/` and implement each paper as a delta on top of it. For every paper, the first question is: *which part changed?*
 
 ## Papers
 
@@ -34,7 +34,7 @@ Results at this scale describe small models, not frontier ones.
 
 ```
 core/            the shared training loop
-papers/<name>/   one folder per paper: model, data, tests, notes
+papers/<name>/   one folder per paper: code, tests, notes
 PLAN.md          learning plan and reading list
 ```
 
@@ -42,7 +42,7 @@ PLAN.md          learning plan and reading list
 
 ```bash
 pip install -r requirements.txt
-pytest papers/word2vec -x
+pytest
 ```
 
-Tests fail until the corresponding code is written; the table above shows what is done.
+The table above shows what is done so far.
