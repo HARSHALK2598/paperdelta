@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+*.pt
+
+# Course assignment solutions: keep local, never publish
+private/
